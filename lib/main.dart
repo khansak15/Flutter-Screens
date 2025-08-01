@@ -15,10 +15,13 @@ class _MyAppState extends State<MyApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Scaffold(
+      debugShowCheckedModeBanner: false, 
+      theme: ThemeData(
+        primarySwatch: Colors.red, 
+      ),
+       home: Scaffold(
         appBar: AppBar(
-          title: Text('Login'),
-        
+          title: Text('Login'), 
         ),
         body: SingleChildScrollView(
           
@@ -156,7 +159,7 @@ class _MyAppState extends State<MyApp> {
                       ],
                     ),
 
-                    SizedBox(height: 30,), 
+                    SizedBox(height: 25,), 
 
                     TextButton(
                           onPressed: () {},
